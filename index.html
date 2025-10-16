@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AI-Powered Script Writer</title>
+  <link rel="stylesheet" href="static/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>AI-Powered Script Writer</h1>
+    <p class="lead">Give one word. Get a ready-to-use movie/TV script outline + scene.</p>
+
+    <label>Word</label>
+    <input id="word" placeholder="e.g. Lighthouse" />
+
+    <label>Genre</label>
+    <select id="genre">
+      <option>Drama</option>
+      <option>Thriller</option>
+      <option>Comedy</option>
+      <option>Horror</option>
+      <option>Romance</option>
+      <option>Sci-Fi</option>
+    </select>
+
+    <label>Length</label>
+    <select id="length">
+      <option value="short">Short (outline + short scene)</option>
+      <option value="medium">Medium (detailed outline + scene)</option>
+      <option value="long">Long (extended outline + scene)</option>
+    </select>
+
+    <div class="row">
+      <button id="generate">Generate</button>
+      <button id="download" disabled>Download .txt</button>
+    </div>
+
+    <div id="status"></div>
+    <pre id="output" class="output" spellcheck="false"></pre>
+    <p class="note">Tip: For real AI generation, run the included Flask backend and set your OpenAI API key as an environment variable.</p>
+  </div>
+  <script src="static/script.js"></script>
+</body>
+</html>
